@@ -32,22 +32,22 @@ Latest run on the synthetic set (350 lines: 20 sentences x 5 fonts x 3 image-qua
 
 | Engine | Lines | CER | WER | Exact lines | Speed |
 |---|---|---|---|---|---|
-| easyocr | 350 | 13.6% | 49.0% | 9.4% | 242 ms |
-| tesseract | 350 | 39.2% | 57.2% | 32.6% | 33 ms |
+| easyocr | 350 | 13.6% | 49.0% | 9.4% | 433 ms |
+| tesseract | 350 | 45.6% | 60.7% | 30.3% | 37 ms |
 
 **CER by style**
 
 | Engine | nastaliq | naskh |
 |---|---|---|
 | easyocr | 20.9% | 8.7% |
-| tesseract | 49.5% | 32.3% |
+| tesseract | 56.7% | 38.2% |
 
 **CER by degradation**
 
 | Engine | clean | mild | heavy |
 |---|---|---|---|
 | easyocr | 10.6% | 14.7% | 14.8% |
-| tesseract | 15.7% | 31.8% | 73.7% |
+| tesseract | 24.1% | 37.0% | 80.0% |
 <!-- LEADERBOARD:END -->
 
 Measured on a single-core CPU machine (2026-09-19): Tesseract 5.3.4 with the `tessdata_fast` `urd` model, EasyOCR 1.7.2. Speed is not comparable across machines.
