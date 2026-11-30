@@ -32,8 +32,8 @@ Latest run on the synthetic set (350 lines: 20 sentences x 5 fonts x 3 image-qua
 
 | Engine | Lines | CER | WER | Exact lines | Speed |
 |---|---|---|---|---|---|
-| easyocr | 350 | 13.6% | 49.0% | 9.4% | 433 ms |
-| tesseract | 350 | 45.6% | 60.7% | 30.3% | 37 ms |
+| easyocr | 350 | 13.6% | 49.0% | 9.4% | 308 ms |
+| tesseract | 350 | 45.6% | 60.7% | 30.3% | 40 ms |
 
 **CER by style**
 
