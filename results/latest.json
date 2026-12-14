@@ -10,12 +10,12 @@
     {
       "engine": "easyocr",
       "samples": 350,
-      "cer": 0.1361,
-      "wer": 0.4917,
-      "cer_strict": 0.1758,
+      "cer": 0.1357,
+      "wer": 0.4896,
+      "cer_strict": 0.1752,
       "exact": 0.0943,
-      "ms_per_line": 554.7371,
-      "cer_micro": 0.126
+      "ms_per_line": 436.4761,
+      "cer_micro": 0.1257
     },
     {
       "engine": "tesseract",
@@ -24,7 +24,7 @@
       "wer": 0.6067,
       "cer_strict": 0.4572,
       "exact": 0.3029,
-      "ms_per_line": 46.8035,
+      "ms_per_line": 37.3429,
       "cer_micro": 0.4392
     }
   ]
