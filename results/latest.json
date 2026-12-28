@@ -14,7 +14,7 @@
       "wer": 0.4917,
       "cer_strict": 0.1758,
       "exact": 0.0943,
-      "ms_per_line": 547.1812,
+      "ms_per_line": 553.9138,
       "cer_micro": 0.126
     },
     {
@@ -24,7 +24,7 @@
       "wer": 0.6067,
       "cer_strict": 0.4572,
       "exact": 0.3029,
-      "ms_per_line": 43.8734,
+      "ms_per_line": 46.5453,
       "cer_micro": 0.4392
     }
   ]

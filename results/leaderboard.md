@@ -2,8 +2,8 @@
 
 | Engine | Lines | CER | WER | Exact lines | Speed |
 |---|---|---|---|---|---|
-| easyocr | 350 | 13.6% | 49.2% | 9.4% | 547 ms |
-| tesseract | 350 | 45.6% | 60.7% | 30.3% | 44 ms |
+| easyocr | 350 | 13.6% | 49.2% | 9.4% | 554 ms |
+| tesseract | 350 | 45.6% | 60.7% | 30.3% | 47 ms |
 
 **CER by style**
 
